@@ -1,0 +1,12 @@
+{
+  "name": "ollama-auth-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node auth-proxy/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
